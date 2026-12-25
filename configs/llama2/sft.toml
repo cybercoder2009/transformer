@@ -1,0 +1,8 @@
+n_batch = 2
+grad_accum_steps = 1
+learning_rate = 3e-5
+epochs = 3
+checkpoint_dir = "checkpoints_sft"
+tokenizer_path = "data/llama2/tokenizer.json"
+data_path = "data/llama2/train_3.5M_CN.json"
+base_checkpoint = "checkpoints/llama2_final"

@@ -1,0 +1,7 @@
+n_batch = 2
+grad_accum_steps = 1
+learning_rate = 3e-4
+epochs = 3
+checkpoint_dir = "checkpoints"
+tokenizer_path = "data/llama2/tokenizer.json"
+data_path = "data/llama2/mobvoi_seq_monkey_general_open_corpus.jsonl"

@@ -1,0 +1,6 @@
+#checkpoint_path = "checkpoints/llama2_final"
+checkpoint_path = "checkpoints_sft/llama2_sft_final.mpk"
+tokenizer_path = "data/llama2/tokenizer.json"
+temperature = 0.8
+top_k = 40
+max_new_tokens = 128

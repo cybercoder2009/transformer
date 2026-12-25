@@ -1,0 +1,8 @@
+n_batch = 2
+grad_accum_steps = 1
+learning_rate = 3e-5
+epochs = 3
+checkpoint_dir = "checkpoints/minimind_sft"
+tokenizer_path = "data/minimind/tokenizer.json"
+data_path = "data/minimind/sft_t2t_mini.jsonl"
+base_checkpoint = "checkpoints/minimind/final"
